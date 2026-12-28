@@ -4,6 +4,12 @@
 
 **[Try the demo](https://milindgunjal.github.io/applai/)**. The demo uses a made-up person, made-up companies and made-up jobs.
 
+## Watch the video
+
+[![Watch the Applai video](screenshots/video.jpg)](https://milindgunjal.github.io/applai/Applai_Video.mp4)
+
+What Applai does and how to set it up, in 2 minutes 26 seconds, with captions. The voice is computer-generated.
+
 ![The court on a laptop](screenshots/laptop-shot.png)
 
 | Court | Listings | Tailored resume | Tracker |
@@ -55,5 +61,6 @@ I designed it and built it together with [Claude](https://claude.ai).
 | `index.html` | The app |
 | `config.js` | The made-up person, jobs and applications |
 | `demo-job.html` | The made-up application form |
+| `Applai_Video.mp4` | The explainer video |
 | `pdf-font.js`, `resume-font.js` | Carlito, for the PDFs ([license](FONT_LICENSE.txt)) |
 | `Applai_Starter.zip` | The starter kit for your own copy |
