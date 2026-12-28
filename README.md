@@ -12,10 +12,11 @@
 
 ## What it does
 
-- **Listings:** jobs matched to your skills, as a list or as swipe cards, with search buttons for the big job sites.
+- **Listings:** jobs matched to your skills, as a list or as swipe cards, with search buttons for the big job sites. The same job from several sites becomes one listing, so you apply only once.
 - **Tailored resume and cover letter:** built only from your own facts, and saved as PDF. Missing skills are shown, never added.
 - **Court:** pull back and shoot an approved resume into the hoop. The flight path gets harder to read as the company gets bigger.
 - **Tracker:** every status with dates, a pie chart, and Excel and PDF downloads.
+- **Daily email check:** at a time you choose, such as around 5 PM, Claude reads Gmail, updates the Tracker from replies, and adds jobs from LinkedIn, Indeed and other alert emails to Listings.
 - **Network and Interviews:** events, people to contact, email templates, interview questions and prep notes.
 - **Chrome extension:** fills in application forms and adds jobs you find.
 - **You stay in charge:** Applai never submits an application or sends an email.
