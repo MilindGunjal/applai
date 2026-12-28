@@ -13,6 +13,7 @@
 ## What it does
 
 - **Listings:** jobs matched to your skills, as a list or as swipe cards, with search buttons for the big job sites. The same job from several sites becomes one listing, so you apply only once.
+- **Your roles and regions:** choose what you want to see in Profile, and add your own roles and countries with the + button.
 - **Tailored resume and cover letter:** built only from your own facts, and saved as PDF. Missing skills are shown, never added.
 - **Court:** pull back and shoot an approved resume into the hoop. The flight path gets harder to read as the company gets bigger.
 - **Tracker:** every status with dates, a pie chart, and Excel and PDF downloads.
