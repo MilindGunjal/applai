@@ -18,7 +18,7 @@ What Applai does and how to set it up, in 2 minutes 26 seconds, with captions. T
 
 ## What it does
 
-- **Listings:** jobs matched to your skills, as a list or as swipe cards, with search buttons for the big job sites. The same job from several sites becomes one listing, so you apply only once.
+- **Listings:** jobs matched to your skills, as a list or as swipe cards (swipe the last card up to search for more), with search buttons for the big job sites. The same job from several sites becomes one listing, so you apply only once.
 - **Your roles and regions:** choose what you want to see in Profile, and add your own roles and countries with the + button.
 - **Tailored resume and cover letter:** built only from your own facts, and saved as PDF. Missing skills are shown, never added.
 - **Court:** pull back and shoot an approved resume into the hoop. The flight path gets harder to read as the company gets bigger.
