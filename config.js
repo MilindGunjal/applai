@@ -1,6 +1,6 @@
 /* The demo's settings: a made-up person, made-up companies and dates that follow today's date.
    To make your own Applai, use Applai_Starter.zip and Setup_Guide.pdf instead of editing this file. */
-const D_=n=>{const d=new Date();d.setHours(12);d.setDate(d.getDate()+n);return d},ISO=n=>{const d=D_(n);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')},SHORT=n=>D_(n).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}),LONG_=n=>D_(n).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric'}),JOB=n=>new URL('demo-job.html?job='+n,location.href).href;
+const D_=n=>{const d=new Date();if(d.getHours()<4)d.setDate(d.getDate()-1);d.setHours(12);d.setDate(d.getDate()+n);return d},ISO=n=>{const d=D_(n);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')},SHORT=n=>D_(n).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}),LONG_=n=>D_(n).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric'}),JOB=n=>new URL('demo-job.html?job='+n,location.href).href;
 self.APPLAI_CONFIG = {
   createdOn: ISO(-14),
   artifactUrl: '',
