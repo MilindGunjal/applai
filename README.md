@@ -1,6 +1,6 @@
 # Applai
 
-**A job application app with a basketball game built in.** Find a job, tailor a resume and cover letter to it, take the shot, and track what happens next.
+**A job application app that's actually fun to use.** It has a basketball game built in. Find a job, tailor a resume and cover letter to it, take the shot, and track what happens next.
 
 **[Try the demo](https://milindgunjal.github.io/applai/)**. The demo uses a made-up person, made-up companies and made-up jobs.
 
